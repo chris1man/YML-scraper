@@ -11,15 +11,6 @@
     </categories>
     <offers>
       <offer id="1" available="true">
-        <name>Новогодняя композиция &quot;Алый бархат&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_1906.JPG.webp</picture>
-        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-alyy-barhat/</url>
-        <description>Новогодняя композиция &quot;Алый бархат&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="2" available="true">
         <name>Букет из кустовых хризантем &quot;Морозный рубин&quot;</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -27,6 +18,15 @@
         <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_4476_8ydq-xq.jpg.webp</picture>
         <url>https://maki-tomsk.ru/cvety/buket-iz-kustovyh-hrizantem/buket-iz-kustovyh-hrizantem-moroznyy-rubin/</url>
         <description>Букет из кустовых хризантем &quot;Морозный рубин&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="2" available="true">
+        <name>Новогодняя композиция &quot;Сумерки зимы&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2342.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-sumerki-zimy/</url>
+        <description>Новогодняя композиция &quot;Сумерки зимы&quot;. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="3" available="true">
         <name>Новогодняя композиция &quot;Праздничная искорка&quot;</name>
@@ -47,33 +47,6 @@
         <description>Сборный букет &quot;Огненный шёлк&quot;. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="5" available="true">
-        <name>Букет из 3 белых гортензий с эвкалиптом</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/23/IMG_6284.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-gortenziy/buket-iz-3-belyh-gortenziy-s-evkaliptom/</url>
-        <description>Букет из 3 белых гортензий с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="6" available="true">
-        <name>Новогодняя композиция &quot;Бархат зимы&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_0648.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-barhat-zimy/</url>
-        <description>Новогодняя композиция &quot;Бархат зимы&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="7" available="true">
-        <name>Новогодняя композиция &quot;Морозный жемчуг&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>1</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_0056.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-moroznyy-zhemchug/</url>
-        <description>Новогодняя композиция &quot;Морозный жемчуг&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="8" available="true">
         <name>Новогодняя композиция &quot;Хрустальная сказка&quot;</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -82,23 +55,50 @@
         <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-hrustalnaya-skazka/</url>
         <description>Новогодняя композиция &quot;Хрустальная сказка&quot;. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="9" available="true">
-        <name>Букет из 3 розовых гортензий с эвкалиптом</name>
+      <offer id="6" available="true">
+        <name>Амариллис с рисунком</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/23/IMG_6301.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-gortenziy/buket-iz-3-rozovyh-gortenziy-s-evkaliptom/</url>
-        <description>Букет из 3 розовых гортензий с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2256.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety-ru/amarillis-s-risunkom/</url>
+        <description>Амариллис с рисунком. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="7" available="true">
+        <name>Амариллис с блестками</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2253.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety-ru/amarillis-s-blestkami/</url>
+        <description>Амариллис с блестками. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="8" available="true">
+        <name>Амариллис цветной</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2258.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety-ru/amarillis-cvetnoy/</url>
+        <description>Амариллис цветной. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="9" available="true">
+        <name>Амариллис с надписью</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2250.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety-ru/amarillis-s-nadpisyu/</url>
+        <description>Амариллис с надписью. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="10" available="true">
-        <name>Монобукет из 5 малиновых альстромерий</name>
+        <name>Амариллис бархатный</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/27/IMG_7263.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-alstromeriy/monobuket-iz-5-malinovyh-alstromeriy/</url>
-        <description>Монобукет из 5 малиновых альстромерий. Свежие цветы с доставкой по Томску.</description>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2257.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety-ru/amarillis-barhatnyy/</url>
+        <description>Амариллис бархатный. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="11" available="true">
         <name>Охапка илекса</name>
@@ -155,6 +155,15 @@
         <description>Букет из 9 роз с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="17" available="true">
+        <name>Букет из 7 белых кустовых роз с эвкалиптом</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_7442.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-kustovyh-roz/buket-iz-7-belyh-kustovyh-roz-s-evkaliptom/</url>
+        <description>Букет из 7 белых кустовых роз с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="18" available="true">
         <name>Букет из 15 роз Silantoi с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -163,7 +172,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-silantoi-s-evkaliptom/</url>
         <description>Букет из 15 роз Silantoi с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="18" available="true">
+      <offer id="19" available="true">
         <name>Букет из 15 роз Hermosa в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -172,7 +181,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-hermosa-v-oformlenii/</url>
         <description>Букет из 15 роз Hermosa в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="19" available="true">
+      <offer id="20" available="true">
         <name>Букет из 101 розы Full monty в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -181,7 +190,16 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-101-rozy-full-monty-v-oformlenii/</url>
         <description>Букет из 101 розы Full monty в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="20" available="true">
+      <offer id="21" available="true">
+        <name>Букет из 3 нежно-розовых кустовых роз с эвкалиптом</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_7428.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-kustovyh-roz/buket-iz-3-nezhno-rozovyh-kustovyh-roz-s-evkaliptom/</url>
+        <description>Букет из 3 нежно-розовых кустовых роз с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="22" available="true">
         <name>Букет из 25 роз Mondial с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -190,7 +208,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-25-roz-mondial-s-evkaliptom/</url>
         <description>Букет из 25 роз Mondial с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="21" available="true">
+      <offer id="23" available="true">
         <name>Букет из 9 пионовидных роз Pink Expression с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -199,7 +217,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-9-pionovidnyh-roz-pink-expression-s-evkaliptom/</url>
         <description>Букет из 9 пионовидных роз Pink Expression с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="22" available="true">
+      <offer id="24" available="true">
         <name>Букет из 9 роз Full monty с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -208,7 +226,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-9-roz-full-monty-s-evkaliptom/</url>
         <description>Букет из 9 роз Full monty с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="23" available="true">
+      <offer id="25" available="true">
         <name>Букет из 15 роз Pink Mondial в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -217,16 +235,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-pink-mondial-v-oformlenii/</url>
         <description>Букет из 15 роз Pink Mondial в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="24" available="true">
-        <name>Букет из 11 бело-розовых кустовых роз в оформлении</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>3</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/26/IMG_0607.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-kustovyh-roz/buket-iz-11-belo-rozovyh-kustovyh-roz-v-oformlenii/</url>
-        <description>Букет из 11 бело-розовых кустовых роз в оформлении. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="25" available="true">
+      <offer id="26" available="true">
         <name>Букет из 15 пионовидных роз Princess Crown в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -234,15 +243,6 @@
         <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_6881.jpg.webp</picture>
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-pionovidnyh-roz-princess-crown-v-oformlenii/</url>
         <description>Букет из 15 пионовидных роз Princess Crown в оформлении. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="26" available="true">
-        <name>Букет из 9 кустовых роз Carat в оформлении</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>3</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/25/IMG_5410.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-kustovyh-roz/buket-iz-9-kustovyh-roz-carat-v-oformlenii/</url>
-        <description>Букет из 9 кустовых роз Carat в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="27" available="true">
         <name>Букет из 15 пионовидных роз Priscilla в оформлении</name>
@@ -254,15 +254,6 @@
         <description>Букет из 15 пионовидных роз Priscilla в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="28" available="true">
-        <name>Букет из 15 роз Carousel в оформлении</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>3</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_6328.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-carousel-v-oformlenii/</url>
-        <description>Букет из 15 роз Carousel в оформлении. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="29" available="true">
         <name>Букет из 5 персиковых кустовых роз с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -270,6 +261,15 @@
         <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_7410_f4nv-wb.jpg.webp</picture>
         <url>https://maki-tomsk.ru/cvety/bukety-iz-kustovyh-roz/buket-iz-5-persikovyh-kustovyh-roz-s-evkaliptom/</url>
         <description>Букет из 5 персиковых кустовых роз с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="29" available="true">
+        <name>Букет из 15 роз Carousel в оформлении</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_6328.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-carousel-v-oformlenii/</url>
+        <description>Букет из 15 роз Carousel в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="30" available="true">
         <name>Букет из 5 пионовидных роз Candlelight с эвкалиптом</name>
@@ -281,6 +281,33 @@
         <description>Букет из 5 пионовидных роз Candlelight с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="31" available="true">
+        <name>Новогодняя композиция &quot;Гринч&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2033_f9du-66.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-grinch/</url>
+        <description>Новогодняя композиция &quot;Гринч&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="32" available="true">
+        <name>Букет из одиночных хризантем &quot;Зимняя ягода&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_6551.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-hrizantem/buket-iz-odinochnyh-hrizantem-zimnyaya-yagoda/</url>
+        <description>Букет из одиночных хризантем &quot;Зимняя ягода&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="33" available="true">
+        <name>Букет из 3 одиночных хризантем Tutu с эвкалиптом</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_5718.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-hrizantem/buket-iz-3-odinochnyh-hrizantem-tutu-s-evkaliptom/</url>
+        <description>Букет из 3 одиночных хризантем Tutu с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="34" available="true">
         <name>Букет из кустовых хризантем &quot;Ванильный аккорд&quot;</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -289,106 +316,7 @@
         <url>https://maki-tomsk.ru/cvety/buket-iz-kustovyh-hrizantem/buket-iz-kustovyh-hrizantemvanilnyy-akkord/</url>
         <description>Букет из кустовых хризантем &quot;Ванильный аккорд&quot;. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="32" available="true">
-        <name>Новогодняя композиция &quot;Ягодный карнавал&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_0587.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-yagodnyy-karnaval/</url>
-        <description>Новогодняя композиция &quot;Ягодный карнавал&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="33" available="true">
-        <name>Букет из пионовидных роз и эустом &quot;Кремовый прованс&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_4219.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/duobukety/buket-iz-pionovidnyh-roz-i-eustom-kremovyy-provans/</url>
-        <description>Букет из пионовидных роз и эустом &quot;Кремовый прованс&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="34" available="true">
-        <name>Сборный букет &quot;Ягодный бархат&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/28/IMG_3616.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-yagodnyy-barhat/</url>
-        <description>Сборный букет &quot;Ягодный бархат&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
       <offer id="35" available="true">
-        <name>Букет из гортензии и эустомы &quot;Румянец фарфора&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/29/IMG_0556.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/duobukety/buket-iz-gortenzii-i-eustomy-rumyanec-farfora/</url>
-        <description>Букет из гортензии и эустомы &quot;Румянец фарфора&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="36" available="true">
-        <name>Новогодняя ель &quot;Волшебный лес&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_0801.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-el-volshebnyy-les/</url>
-        <description>Новогодняя ель &quot;Волшебный лес&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="37" available="true">
-        <name>Букет из 7 нежно-розовых мини гербер с эвкалиптом</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/27/IMG_8083.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-gerber/buket-iz-7-nezhno-rozovyh-mini-gerber-s-evkaliptom/</url>
-        <description>Букет из 7 нежно-розовых мини гербер с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="38" available="true">
-        <name>Новогодний букет &quot;Природный&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/15/novogodnij-buket-prirodnyj_3.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/zimnie/novogodniy-buket-prirodnyy/</url>
-        <description>Новогодний букет &quot;Природный&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="39" available="true">
-        <name>Букет из кустовых хризантем и ромашек &quot;Хлопковый рассвет&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/27/IMG_1582.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/duobukety/buket-iz-kustovyh-hrizantem-i-romashekhlopkovyy-rassvet/</url>
-        <description>Букет из кустовых хризантем и ромашек &quot;Хлопковый рассвет&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="40" available="true">
-        <name>Сборный букет в бело-розовой гамме &quot;Нежные чувства&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/19/IMG_3765.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-v-belo-rozovoy-gamme-nezhnye-chuvstva/</url>
-        <description>Сборный букет в бело-розовой гамме &quot;Нежные чувства&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="41" available="true">
-        <name>Новогодняя композиция &quot;Жемчужный иней&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_0797.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-zhemchuzhnyy-iney/</url>
-        <description>Новогодняя композиция &quot;Жемчужный иней&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="42" available="true">
-        <name>Сборный букет в бело-сиреневой гамме &quot;Черничный пудинг&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/18/IMG_4446.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-v-belo-sirenevoy-gamme-chernichnyy-puding/</url>
-        <description>Сборный букет в бело-сиреневой гамме &quot;Черничный пудинг&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="43" available="true">
         <name>Монобукет из 15 малиновых альстромерий</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -397,52 +325,34 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-alstromeriy/monobuket-iz-15-malinovyh-alstromeriy/</url>
         <description>Монобукет из 15 малиновых альстромерий. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="44" available="true">
-        <name>Новогодняя композиция &quot;Рубиновый звон&quot;</name>
+      <offer id="36" available="true">
+        <name>Букет из пионовидных роз и эустом &quot;Кремовый прованс&quot;</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_0664.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-rubinovyy-zvon/</url>
-        <description>Новогодняя композиция &quot;Рубиновый звон&quot;. Свежие цветы с доставкой по Томску.</description>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_4219.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/duobukety/buket-iz-pionovidnyh-roz-i-eustom-kremovyy-provans/</url>
+        <description>Букет из пионовидных роз и эустом &quot;Кремовый прованс&quot;. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="45" available="true">
-        <name>Сборный букет &quot;Ласковый рассвет&quot;</name>
+      <offer id="37" available="true">
+        <name>Букет из розовых гортензий &quot;Светлый миг&quot;</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/28/IMG_4809.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-laskovyy-rassvet/</url>
-        <description>Сборный букет &quot;Ласковый рассвет&quot;. Свежие цветы с доставкой по Томску.</description>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/21/IMG_6376.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-gortenziy/buket-iz-rozovyh-gortenziy-svetlyy-mig/</url>
+        <description>Букет из розовых гортензий &quot;Светлый миг&quot;. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="46" available="true">
-        <name>Сборный букет в бело-розовой гамме &quot;Мгновение любви&quot;</name>
+      <offer id="38" available="true">
+        <name>Букет из 3 белых гортензий с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/18/IMG_8979.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-v-belo-rozovoy-gamme-mgnovenie-lyubvi/</url>
-        <description>Сборный букет в бело-розовой гамме &quot;Мгновение любви&quot;. Свежие цветы с доставкой по Томску.</description>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/23/IMG_6284.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-gortenziy/buket-iz-3-belyh-gortenziy-s-evkaliptom/</url>
+        <description>Букет из 3 белых гортензий с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="47" available="true">
-        <name>Букет из кустовых хризантем и ромашек &quot;Летний шлейф&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/30/IMG_8934.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/duobukety/buket-iz-kustovyh-hrizantem-i-romashek-letniy-shleyf/</url>
-        <description>Букет из кустовых хризантем и ромашек &quot;Летний шлейф&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="48" available="true">
-        <name>Сборный букет &quot;Мелодия нежности&quot;</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/30/IMG_9557.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-melodiya-nezhnosti/</url>
-        <description>Сборный букет &quot;Мелодия нежности&quot;. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="49" available="true">
+      <offer id="39" available="true">
         <name>Сборный букет &quot;Багровый аккорд&quot;</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -451,14 +361,104 @@
         <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-bagrovyy-akkord/</url>
         <description>Сборный букет &quot;Багровый аккорд&quot;. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="50" available="true">
-        <name>Букет из 11 белых кустовых хризантем SANTINI</name>
+      <offer id="40" available="true">
+        <name>Новогодняя композиция &quot;Хрустальная сказка&quot;</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
         <categoryId>4</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_5970.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/buket-iz-kustovyh-hrizantem/buket-iz-11-belyh-kustovyh-hrizantem-santini/</url>
-        <description>Букет из 11 белых кустовых хризантем SANTINI. Свежие цветы с доставкой по Томску.</description>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2016.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-hrustalnaya-skazka/</url>
+        <description>Новогодняя композиция &quot;Хрустальная сказка&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="41" available="true">
+        <name>Букет из амариллисов &quot;Кармен&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/15/buket-iz-amarillisov-karmen.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/klassicheskie/buket-iz-amarillisov-karmen/</url>
+        <description>Букет из амариллисов &quot;Кармен&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="42" available="true">
+        <name>Сборный букет в бело-розовой гамме &quot;Мгновение любви&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/18/IMG_8979.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-v-belo-rozovoy-gamme-mgnovenie-lyubvi/</url>
+        <description>Сборный букет в бело-розовой гамме &quot;Мгновение любви&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="43" available="true">
+        <name>Букет из гортензии и эустомы &quot;Румянец фарфора&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/29/IMG_0556.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/duobukety/buket-iz-gortenzii-i-eustomy-rumyanec-farfora/</url>
+        <description>Букет из гортензии и эустомы &quot;Румянец фарфора&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="44" available="true">
+        <name>Букет из кустовых хризантем и ромашек &quot;Летний шлейф&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/30/IMG_8934.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/duobukety/buket-iz-kustovyh-hrizantem-i-romashek-letniy-shleyf/</url>
+        <description>Букет из кустовых хризантем и ромашек &quot;Летний шлейф&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="45" available="true">
+        <name>Букет из амариллисов &quot;Белая ночь&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/15/buket-iz-amarillisov-belaya-noch.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/klassicheskie/buket-iz-amarillisov-belaya-noch/</url>
+        <description>Букет из амариллисов &quot;Белая ночь&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="46" available="true">
+        <name>Сборный букет в бело-сиреневой гамме &quot;Черничный пудинг&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/18/IMG_4446.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-v-belo-sirenevoy-gamme-chernichnyy-puding/</url>
+        <description>Сборный букет в бело-сиреневой гамме &quot;Черничный пудинг&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="47" available="true">
+        <name>Новогодняя композиция &quot;Хвойный кармин&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2334.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/kompozicii/interernye-kompozicii/novogodnyaya-kompoziciya-hvoynyy-karmin/</url>
+        <description>Новогодняя композиция &quot;Хвойный кармин&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="48" available="true">
+        <name>Сборный букет в бело-розовой гамме &quot;Нежные чувства&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/19/IMG_3765.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-v-belo-rozovoy-gamme-nezhnye-chuvstva/</url>
+        <description>Сборный букет в бело-розовой гамме &quot;Нежные чувства&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="49" available="true">
+        <name>Сборный букет &quot;Ласковый рассвет&quot;</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/28/IMG_4809.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/bukety/sbornye-bukety/sbornyy-buket-laskovyy-rassvet/</url>
+        <description>Сборный букет &quot;Ласковый рассвет&quot;. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="50" available="true">
+        <name>Монобукет из 5 пурпурных альстромерий</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/30/IMG_9858.jpg.webp</picture>
+        <url>https://maki-tomsk.ru/cvety/bukety-iz-alstromeriy/monobuket-iz-5-purpurnyh-alstromeriy/</url>
+        <description>Монобукет из 5 пурпурных альстромерий. Свежие цветы с доставкой по Томску.</description>
       </offer>
     </offers>
   </shop>
