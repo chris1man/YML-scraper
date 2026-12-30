@@ -173,24 +173,6 @@
         <description>Букет из 7 сливочных кустовых роз в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="19" available="true">
-        <name>Букет из 15 роз Deep Purple в оформлении</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>3</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_6730.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-deep-purple-v-oformlenii/</url>
-        <description>Букет из 15 роз Deep Purple в оформлении. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="20" available="true">
-        <name>Букет из 15 роз Esperance в оформлении</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>3</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_6334.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-esperance-v-oformlenii/</url>
-        <description>Букет из 15 роз Esperance в оформлении. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="21" available="true">
         <name>Монобукет из 25 пионовидных роз Candlelight</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -199,7 +181,7 @@
         <url>https://maki-tomsk.ru/rozy/monobuket-iz-25-pionovidnyh-roz-candlelight/</url>
         <description>Монобукет из 25 пионовидных роз Candlelight. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="22" available="true">
+      <offer id="20" available="true">
         <name>Букет из 7 белых кустовых роз с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -208,7 +190,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-kustovyh-roz/buket-iz-7-belyh-kustovyh-roz-s-evkaliptom/</url>
         <description>Букет из 7 белых кустовых роз с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="23" available="true">
+      <offer id="21" available="true">
         <name>Букет из 15 роз Silantoi с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -217,16 +199,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-silantoi-s-evkaliptom/</url>
         <description>Букет из 15 роз Silantoi с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="24" available="true">
-        <name>Букет из 3 нежно-розовых кустовых роз с эвкалиптом</name>
-        <price>1</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>3</categoryId>
-        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_7428.jpg.webp</picture>
-        <url>https://maki-tomsk.ru/cvety/bukety-iz-kustovyh-roz/buket-iz-3-nezhno-rozovyh-kustovyh-roz-s-evkaliptom/</url>
-        <description>Букет из 3 нежно-розовых кустовых роз с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
-      </offer>
-      <offer id="25" available="true">
+      <offer id="22" available="true">
         <name>Букет из 9 пионовидных роз Pink Expression с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -235,7 +208,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-9-pionovidnyh-roz-pink-expression-s-evkaliptom/</url>
         <description>Букет из 9 пионовидных роз Pink Expression с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="26" available="true">
+      <offer id="23" available="true">
         <name>Букет из 9 роз Full monty с эвкалиптом</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -244,7 +217,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-9-roz-full-monty-s-evkaliptom/</url>
         <description>Букет из 9 роз Full monty с эвкалиптом. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="27" available="true">
+      <offer id="24" available="true">
         <name>Букет из 15 роз Pink Mondial в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -253,7 +226,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-pink-mondial-v-oformlenii/</url>
         <description>Букет из 15 роз Pink Mondial в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="28" available="true">
+      <offer id="25" available="true">
         <name>Букет из 15 пионовидных роз Priscilla в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -262,7 +235,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-pionovidnyh-roz-priscilla-v-oformlenii/</url>
         <description>Букет из 15 пионовидных роз Priscilla в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="29" available="true">
+      <offer id="26" available="true">
         <name>Букет из 15 роз Carousel в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -271,7 +244,7 @@
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-15-roz-carousel-v-oformlenii/</url>
         <description>Букет из 15 роз Carousel в оформлении. Свежие цветы с доставкой по Томску.</description>
       </offer>
-      <offer id="30" available="true">
+      <offer id="27" available="true">
         <name>Букет из 101 розы Full monty в оформлении</name>
         <price>1</price>
         <currencyId>RUB</currencyId>
@@ -279,6 +252,33 @@
         <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/31/IMG_5358.jpg.webp</picture>
         <url>https://maki-tomsk.ru/cvety/bukety-iz-roz/buket-iz-101-rozy-full-monty-v-oformlenii/</url>
         <description>Букет из 101 розы Full monty в оформлении. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="28" available="true">
+        <name>Роза Пионовидная Эквадор пачками</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_2965.JPG.webp</picture>
+        <url>https://maki-tomsk.ru/optom/roza-pionovidnaya-ekvador-pachkami/</url>
+        <description>Роза Пионовидная Эквадор пачками. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="29" available="true">
+        <name>Кустовые розы оптом</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_0331.PNG.webp</picture>
+        <url>https://maki-tomsk.ru/optom/roza-kustovaya/</url>
+        <description>Кустовые розы оптом. Свежие цветы с доставкой по Томску.</description>
+      </offer>
+      <offer id="30" available="true">
+        <name>Роза Эквадор пачками</name>
+        <price>1</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://cdn.maki-tomsk.ru/uploads/maki-tomsk.ru/thumbnails/400/533/detailed/32/IMG_9472.webp.webp</picture>
+        <url>https://maki-tomsk.ru/cvety-ru/roza-optom/</url>
+        <description>Роза Эквадор пачками. Свежие цветы с доставкой по Томску.</description>
       </offer>
       <offer id="31" available="true">
         <name>Новогодняя композиция &quot;Гринч&quot;</name>
